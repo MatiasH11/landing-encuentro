@@ -90,17 +90,11 @@ past ones show as "realizado". `page.tsx` revalidates every hour.
 
 ## Design skills
 
-The direction is already chosen (section above). No skill picks a new aesthetic.
+The direction is already chosen (section above). No skill picks a new aesthetic: if one contradicts the direction,
+the direction wins.
 
-- **`design-taste-frontend` (taste-skill)** no longer deals directions here. Its house rules (no tags, no gradients,
-  no rotations, no marquees, two-line headlines…) contradict the chosen poster style: **the direction wins**. Its
-  `inspect.mjs` is still useful for overflow, contrast and screenshots; ignore the FAILs that come from the direction's
-  own pieces. Its working files land in `.taste-skill/` (gitignored).
-- **Finishing passes (impeccable): `animate`, `polish`, `audit`, `optimize`.** Run them inside the direction, never to
-  choose a new one. They load impeccable's `frontend-design` first: read it as a list of anti-patterns, not as a
-  direction. If it contradicts the direction, the direction wins.
-- **Do not use** impeccable's `colorize`, `normalize`, `distill`, `clarify` or `adapt`: they restyle and would fight
-  the direction. `critique` is fine as a read-only review.
-- **`anatomy`** (user-level) only for an isometric explanatory illustration, if a section needs one.
-- The `frontend-design@claude-plugins-official` plugin is disabled for this project (`.claude/settings.local.json`).
+The design skills are not installed in this checkout; `skills-lock.json` pins them (impeccable and taste-skill). If they
+get installed, impeccable's `animate`, `polish`, `audit`, `optimize` and `critique` run inside the direction, and
+`colorize`, `normalize`, `distill`, `clarify` and `adapt` are not used: they restyle.
+
 - Motion must respect `prefers-reduced-motion`. Never read or edit `.env*` files.
